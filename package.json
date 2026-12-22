@@ -6,6 +6,7 @@
   "type": "module",
   "bin": { "pathtruce": "cli.js" },
   "exports": "./check.js",
+  "files": ["cli.js", "check.js"],
   "engines": { "node": ">=20" },
   "scripts": { "test": "node --test" },
   "repository": "github:piddb/pathtruce"
