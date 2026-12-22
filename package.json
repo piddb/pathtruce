@@ -1,0 +1,12 @@
+{
+  "name": "pathtruce",
+  "version": "0.1.0",
+  "description": "Catch Git paths that can break checkouts across operating systems.",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "pathtruce": "cli.js" },
+  "exports": "./check.js",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "repository": "github:piddb/pathtruce"
+}
